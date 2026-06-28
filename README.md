@@ -53,3 +53,24 @@ Nesta seção, foram documentados os testes de comandos estruturados no Notebook
 Durante os testes no NotebookLM, observou-se que as respostas iniciais da IA podem apresentar conceitos muito teóricos ou genéricos (ex: "seja empático com o paciente"). 
 
 * **Estratégia de Correção:** Para extrair o máximo de valor prático, a abordagem utilizada foi refinar o comando solicitando que a IA **reescrevesse a resposta simulando um diálogo real** (contendo as falas exatas da nutricionista e as reações da paciente). Essa técnica permitiu visualizar a aplicação da Entrevista Motivacional na prática e facilitou a internalização das habilidades de condução para as consultas e atendimentos via WhatsApp.
+  
+## Miniguia de Estudo
+Consolidação dos aprendizados práticos e conceituais desenvolvidos para aplicação clínica.
+
+### Resumos Estruturados
+
+*   **Comer Noturno por Cansaço:** O comer emocional no período noturno, frequentemente observado em mulheres multitarefas, funciona como uma válvula de escape para o esgotamento mental do dia. A abordagem comportamental preconiza que o nutricionista não prescreva restrições severas nesse horário (o que aumentaria a ansiedade), mas sim ajude a paciente a identificar o cansaço como o real gatilho, inserindo pausas de descompressão e melhorando a distribuição calórica e de nutrientes ao longo do dia para reduzir a fome física à noite.
+*   **Motivação na Primeira Consulta:** A automotivação e o autocomprometimento não são gerados por imposição de metas pelo profissional, mas sim pelo despertar da motivação intrínseca do paciente. Utilizando perguntas abertas, o nutricionista conduz o indivídue a refletir sobre os custos de continuar no comportamento atual e os benefícios reais da mudança, fazendo com que o paciente verbalize o seu próprio desejo e capacidade de mudar.
+
+### Glossário de Termos-Chave
+
+*   **Loop do Hábito:** Conceito neurocientífico estruturado por Charles Duhigg que explica o funcionamento de qualquer comportamento automatizado no cérebro através de três etapas: 
+    1. **Deixa (ou Gatilho):** O estímulo físico, emocional ou ambiental que dispara o comportamento (ex: o cansaço ao chegar em casa).
+    2. **Rotina:** A ação executada em resposta ao gatilho (ex: buscar um alimento hiperpalatável).
+    3. **Recompensa:** A sensação de prazer ou alívio gerada pelo cérebro (ex: dopamina e relaxamento momentâneo). O manejo clínico foca em manter a deixa e a recompensa, modificando apenas a rotina.
+*   **Modelo Transteórico:** Modelo psicológico (de Prochaska e DiClemente) que mapeia a prontidão do paciente para a mudança em estágios: Pré-contemplação (não vê problema), Contemplação (sabe que precisa mudar, mas hesita), Preparação (planeja mudar logo), Ação (está mudando de fato) e Manutenção (sustenta o hábito). Na Nutrição Comportamental, o foco é fazer o paciente transitar de forma realista entre esses estágios, evitando o abandono do tratamento.
+*   **Entrevista Motivacional:** Estilo de comunicação colaborativo e centrado no paciente, focado em resolver a ambivalência em relação à mudança de comportamento. Em vez de confrontar ou dar conselhos diretos ("você precisa comer salada"), o nutricionista utiliza a escuta reflexiva e o acolhimento para guiar o paciente a encontrar suas próprias razões para mudar, fortalecendo a autonomia e a adesão ao tratamento a longo prazo.
+
+### Prompts Reutilizáveis
+Os comandos documentados na seção de Engenharia de Prompts foram salvos para serem reutilizados em futuras revisões ou para treinar a IA com novos estudos de caso dentro do NotebookLM.
+
